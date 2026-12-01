@@ -1,6 +1,6 @@
 {
   "modificado": "2026-12-01",
-  "actualizado": "2026-12-01T13:25:35.373681+00:00",
+  "actualizado": "2026-12-01T13:28:31.944922+00:00",
   "obras": [
     {
       "id": "9",
@@ -252,24 +252,24 @@
       "corto": "KM 250 (CONESA) A KM 225 (ESQ. CROTTO)",
       "contratista": "MARCALBA",
       "contrato": 11981882529.25,
-      "ejecutado": 8475024829.449999,
-      "previsto": 5709486519.06054,
+      "ejecutado": 8553607500.369999,
+      "previsto": 5760702543.976859,
       "fin": "2027-06-06",
       "plazo": 0.4777777777777778,
       "toneladas_previstas": 43366.584,
-      "toneladas_colocadas": 32239.662959999998,
+      "toneladas_colocadas": 32702.154959999996,
       "longitud_total_m": 25000.0,
-      "longitud_intervenida_m": 17982.742885516876,
+      "longitud_intervenida_m": 18316.14628884235,
       "plazo_contrato_dias": 360,
       "dias_corridos_consumidos": 172,
       "plazo_corte": "2026-12-01",
       "inicio": "2026-06-12",
       "fin_prevista": "2027-06-06",
       "produccion_efectiva": {
-        "toneladas": 40628.3448,
-        "dias": 95,
-        "corte": "2026-11-29",
-        "promedio": 427.66678736842107
+        "toneladas": 41090.8368,
+        "dias": 96,
+        "corte": "2026-11-30",
+        "promedio": 428.02955
       }
     },
     {
@@ -280,7 +280,7 @@
       "contratista": "POSE",
       "contrato": 10895985337.449999,
       "ejecutado": 6684459538.349999,
-      "previsto": 3594348602.372466,
+      "previsto": 3662094136.020289,
       "fin": "2027-05-06",
       "plazo": 0.5242424242424243,
       "toneladas_previstas": 53320.78199999999,
@@ -295,7 +295,7 @@
       "produccion_efectiva": {
         "toneladas": 35385.806319999996,
         "dias": 75,
-        "corte": "2026-11-29",
+        "corte": "2026-11-30",
         "promedio": 471.8107509333333
       }
     },
