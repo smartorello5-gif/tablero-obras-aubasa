@@ -1,6 +1,6 @@
 {
   "modificado": "2026-12-01",
-  "actualizado": "2026-12-01T13:15:36.606380+00:00",
+  "actualizado": "2026-12-01T13:17:32.864477+00:00",
   "obras": [
     {
       "id": "9",
@@ -117,8 +117,8 @@
       "corto": "CONEXIÓN CITY BELL - RENGLÓN 1 (Autopista)",
       "contratista": "CPC S.A.",
       "contrato": 15867544909.520004,
-      "ejecutado": 5725333425.929999,
-      "previsto": 5700437811.1556015,
+      "ejecutado": 5751795573.209999,
+      "previsto": 5726899958.435601,
       "fin": "2027-08-13",
       "plazo": 0.5259259259259259,
       "toneladas_previstas": 10324.0608,
@@ -133,7 +133,7 @@
       "produccion_efectiva": {
         "toneladas": 0,
         "dias": 0,
-        "corte": "2026-11-29",
+        "corte": "2026-11-30",
         "promedio": null
       }
     },
