@@ -1,6 +1,6 @@
 {
   "modificado": "2026-12-01",
-  "actualizado": "2026-12-01T13:13:35.325295+00:00",
+  "actualizado": "2026-12-01T13:15:36.606380+00:00",
   "obras": [
     {
       "id": "9",
@@ -90,8 +90,8 @@
       "corto": "4TO CARRIL + REPAV. KM 20,0 A KM 30,42 CALZ. ASC.",
       "contratista": "BRIALES - PELQUE UT",
       "contrato": 12487146809.430002,
-      "ejecutado": 13018729372.800001,
-      "previsto": 12995332238.346899,
+      "ejecutado": 13024581444.6,
+      "previsto": 13001184310.146898,
       "fin": "2027-03-03",
       "plazo": 0.7933333333333333,
       "toneladas_previstas": 53307.15424,
@@ -106,7 +106,7 @@
       "produccion_efectiva": {
         "toneladas": 59208.81607999999,
         "dias": 144,
-        "corte": "2026-11-29",
+        "corte": "2026-11-30",
         "promedio": 411.17233388888883
       }
     },
