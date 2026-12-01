@@ -1,6 +1,6 @@
 {
   "modificado": "2026-12-01",
-  "actualizado": "2026-12-01T13:22:34.404130+00:00",
+  "actualizado": "2026-12-01T13:25:35.373681+00:00",
   "obras": [
     {
       "id": "9",
@@ -199,7 +199,7 @@
       "contratista": "VIAL AGRO",
       "contrato": 24032992675.16,
       "ejecutado": 12735069526.220001,
-      "previsto": 13106931216.69934,
+      "previsto": 13194562744.920008,
       "fin": "2027-09-13",
       "plazo": 0.4685185185185185,
       "toneladas_previstas": 124714.5524,
@@ -214,7 +214,7 @@
       "produccion_efectiva": {
         "toneladas": 68899.28963515426,
         "dias": 126,
-        "corte": "2026-11-29",
+        "corte": "2026-11-30",
         "promedio": 546.8197590091607
       }
     },
@@ -225,24 +225,24 @@
       "corto": "VIADUCTO / C. DESCENDENTE",
       "contratista": "FONTANA NICASTRO",
       "contrato": 6168487211.29,
-      "ejecutado": 4283239862.5200005,
-      "previsto": 3042708754.9181075,
+      "ejecutado": 4349616245.29,
+      "previsto": 3074265107.685853,
       "fin": "2027-02-14",
       "plazo": 0.7185185185185186,
       "toneladas_previstas": 24900.177200000002,
-      "toneladas_colocadas": 16984.9856,
+      "toneladas_colocadas": 17337.2636,
       "longitud_total_m": 7944.0,
-      "longitud_intervenida_m": 4530.565236313117,
+      "longitud_intervenida_m": 4643.085346559519,
       "plazo_contrato_dias": 270,
       "dias_corridos_consumidos": 194,
       "plazo_corte": "2026-12-01",
       "inicio": "2026-05-21",
       "fin_prevista": "2027-02-14",
       "produccion_efectiva": {
-        "toneladas": 16984.9856,
-        "dias": 99,
-        "corte": "2026-11-29",
-        "promedio": 171.5655111111111
+        "toneladas": 17337.263600000002,
+        "dias": 100,
+        "corte": "2026-11-30",
+        "promedio": 173.37263600000003
       }
     },
     {
