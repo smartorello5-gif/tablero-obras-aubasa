@@ -1,6 +1,6 @@
 {
   "modificado": "2026-12-14",
-  "actualizado": "2026-12-14T18:22:02.859635+00:00",
+  "actualizado": "2026-12-14T18:24:02.375698+00:00",
   "obras": [
     {
       "id": "9",
@@ -279,24 +279,24 @@
       "corto": "KM 225 (ESQ. CROTTO) A KM 250 (CONESA)",
       "contratista": "POSE",
       "contrato": 10895985337.449999,
-      "ejecutado": 7455181784.849999,
-      "previsto": 3809930607.6069183,
+      "ejecutado": 8720209164.74,
+      "previsto": 4302718846.229016,
       "fin": "2027-05-06",
       "plazo": 0.5636363636363636,
       "toneladas_previstas": 53320.78199999999,
-      "toneladas_colocadas": 39546.18472,
+      "toneladas_colocadas": 46371.924399999996,
       "longitud_total_m": 25000.0,
-      "longitud_intervenida_m": 16341.231382146065,
+      "longitud_intervenida_m": 22278.958784708317,
       "plazo_contrato_dias": 330,
       "dias_corridos_consumidos": 186,
       "plazo_corte": "2026-12-14",
       "inicio": "2026-06-11",
       "fin_prevista": "2027-05-06",
       "produccion_efectiva": {
-        "toneladas": 39546.18472,
-        "dias": 78,
-        "corte": "2026-12-03",
-        "promedio": 507.00236820512816
+        "toneladas": 46371.924399999996,
+        "dias": 87,
+        "corte": "2026-12-13",
+        "promedio": 533.0106252873563
       }
     },
     {
