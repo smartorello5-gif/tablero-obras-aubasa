@@ -1,6 +1,6 @@
 {
   "modificado": "2026-12-14",
-  "actualizado": "2026-12-14T17:08:45.744112+00:00",
+  "actualizado": "2026-12-14T17:12:39.129826+00:00",
   "obras": [
     {
       "id": "9",
@@ -36,7 +36,7 @@
       "corto": "KM 273 (MAIPÚ) A KM 203 (DOLORES) ETAPA 1",
       "contratista": "POSE-COARCO UT",
       "contrato": 18864639802.9,
-      "ejecutado": 18390763494.219994,
+      "ejecutado": 18393907814.219994,
       "previsto": 0.0,
       "fin": "2027-03-15",
       "plazo": 0.8220502901353965,
@@ -52,7 +52,7 @@
       "produccion_efectiva": {
         "toneladas": 104135.71143999998,
         "dias": 183,
-        "corte": "2026-12-03",
+        "corte": "2026-12-05",
         "promedio": 569.0476034972677
       }
     },
