@@ -1,6 +1,6 @@
 {
   "modificado": "2026-12-14",
-  "actualizado": "2026-12-14T17:17:38.807839+00:00",
+  "actualizado": "2026-12-14T17:19:39.327150+00:00",
   "obras": [
     {
       "id": "9",
@@ -63,8 +63,8 @@
       "corto": "4TO CARRIL + REPAV. KM 11,4 A KM 20,0 CALZ. ASCEN.",
       "contratista": "KAVOS S.A. - C&E UT",
       "contrato": 8877909055.61,
-      "ejecutado": 8800172448.489998,
-      "previsto": 8792864417.01918,
+      "ejecutado": 8814877396.429998,
+      "previsto": 8807325651.863281,
       "fin": "2026-12-31",
       "plazo": 0.9570405727923628,
       "toneladas_previstas": 41927.89952,
@@ -79,7 +79,7 @@
       "produccion_efectiva": {
         "toneladas": 39339.46848,
         "dias": 125,
-        "corte": "2026-12-03",
+        "corte": "2026-12-12",
         "promedio": 314.71574784
       }
     },
