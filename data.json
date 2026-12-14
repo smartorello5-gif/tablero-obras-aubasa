@@ -1,6 +1,6 @@
 {
   "modificado": "2026-12-14",
-  "actualizado": "2026-12-14T17:52:41.306761+00:00",
+  "actualizado": "2026-12-14T18:01:44.047847+00:00",
   "obras": [
     {
       "id": "9",
@@ -198,24 +198,24 @@
       "corto": "KM 273 (MAIPÚ) A KM 340 (CNEL. VIDAL) ETAPA 2",
       "contratista": "VIAL AGRO",
       "contrato": 24032992675.16,
-      "ejecutado": 13064013943.830002,
-      "previsto": 13385884392.099688,
+      "ejecutado": 13788255852.020002,
+      "previsto": 14023623216.031954,
       "fin": "2027-09-13",
       "plazo": 0.4925925925925926,
       "toneladas_previstas": 124714.5524,
-      "toneladas_colocadas": 68804.24642929519,
+      "toneladas_colocadas": 72395.1140292952,
       "longitud_total_m": 66630.0,
-      "longitud_intervenida_m": 35690.74976695999,
+      "longitud_intervenida_m": 37868.93817618588,
       "plazo_contrato_dias": 540,
       "dias_corridos_consumidos": 266,
       "plazo_corte": "2026-12-14",
       "inicio": "2026-03-23",
       "fin_prevista": "2027-09-13",
       "produccion_efectiva": {
-        "toneladas": 70951.93283515425,
-        "dias": 128,
-        "corte": "2026-12-03",
-        "promedio": 554.3119752746426
+        "toneladas": 74843.20075515425,
+        "dias": 136,
+        "corte": "2026-12-13",
+        "promedio": 550.3176526114283
       }
     },
     {
