@@ -1,6 +1,6 @@
 {
   "modificado": "2026-12-15",
-  "actualizado": "2026-12-15T14:31:38.179259+00:00",
+  "actualizado": "2026-12-15T14:34:43.318735+00:00",
   "obras": [
     {
       "id": "9",
@@ -279,24 +279,24 @@
       "corto": "KM 225 (ESQ. CROTTO) A KM 250 (CONESA)",
       "contratista": "POSE",
       "contrato": 10895985337.449999,
-      "ejecutado": 8720209164.74,
-      "previsto": 4302718846.229016,
+      "ejecutado": 8759928413.19,
+      "previsto": 4351997670.091227,
       "fin": "2027-05-06",
       "plazo": 0.5666666666666667,
       "toneladas_previstas": 53320.78199999999,
-      "toneladas_colocadas": 46371.924399999996,
+      "toneladas_colocadas": 46582.769199999995,
       "longitud_total_m": 25000.0,
-      "longitud_intervenida_m": 22278.958784708317,
+      "longitud_intervenida_m": 22477.05861295195,
       "plazo_contrato_dias": 330,
       "dias_corridos_consumidos": 187,
       "plazo_corte": "2026-12-15",
       "inicio": "2026-06-11",
       "fin_prevista": "2027-05-06",
       "produccion_efectiva": {
-        "toneladas": 46371.924399999996,
-        "dias": 87,
-        "corte": "2026-12-13",
-        "promedio": 533.0106252873563
+        "toneladas": 46582.769199999995,
+        "dias": 88,
+        "corte": "2026-12-14",
+        "promedio": 529.34965
       }
     },
     {
@@ -306,8 +306,8 @@
       "corto": "DISTRIBUIDOR DIAGONAL 74",
       "contratista": "PELQUE",
       "contrato": 3324952614.45,
-      "ejecutado": 2000469627.1000001,
-      "previsto": 1954359633.6823993,
+      "ejecutado": 2011758217.48,
+      "previsto": 1965648224.0623994,
       "fin": "2027-02-01",
       "plazo": 0.7277777777777777,
       "toneladas_previstas": 17112.8528,
@@ -322,7 +322,7 @@
       "produccion_efectiva": {
         "toneladas": 5128.6868,
         "dias": 19,
-        "corte": "2026-12-13",
+        "corte": "2026-12-14",
         "promedio": 269.93088421052636
       }
     }
