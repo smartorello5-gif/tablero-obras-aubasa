@@ -1,6 +1,6 @@
 {
   "modificado": "2026-12-15",
-  "actualizado": "2026-12-15T12:31:13.536706+00:00",
+  "actualizado": "2026-12-15T12:51:45.638325+00:00",
   "obras": [
     {
       "id": "9",
@@ -10,7 +10,7 @@
       "contratista": "CONCRETNOR-MARCALBA",
       "contrato": 19084903133.419994,
       "ejecutado": 18145903335.9,
-      "previsto": 16829270610.771122,
+      "previsto": 16926861107.45966,
       "fin": "2027-04-07",
       "plazo": 0.7888888888888889,
       "toneladas_previstas": 109205.63968,
