@@ -1,6 +1,6 @@
 {
   "modificado": "2026-12-17",
-  "actualizado": "2026-12-17T12:23:37.994614+00:00",
+  "actualizado": "2026-12-17T13:16:40.874939+00:00",
   "obras": [
     {
       "id": "9",
@@ -10,7 +10,7 @@
       "contratista": "CONCRETNOR-MARCALBA",
       "contrato": 19084903133.419994,
       "ejecutado": 18145903335.9,
-      "previsto": 17024451604.148197,
+      "previsto": 17122042100.836735,
       "fin": "2027-04-07",
       "plazo": 0.7925925925925926,
       "toneladas_previstas": 109205.63968,
@@ -25,7 +25,7 @@
       "produccion_efectiva": {
         "toneladas": 106596.0136,
         "dias": 163,
-        "corte": "2026-12-15",
+        "corte": "2026-12-16",
         "promedio": 653.963273619632
       }
     },
@@ -37,7 +37,7 @@
       "contratista": "POSE-COARCO UT",
       "contrato": 18864639802.9,
       "ejecutado": 18402318870.219994,
-      "previsto": 18273138767.793827,
+      "previsto": 18312572170.132164,
       "fin": "2027-03-15",
       "plazo": 0.8278529980657641,
       "toneladas_previstas": 104346.45799999998,
@@ -52,7 +52,7 @@
       "produccion_efectiva": {
         "toneladas": 104135.71143999998,
         "dias": 183,
-        "corte": "2026-12-15",
+        "corte": "2026-12-16",
         "promedio": 569.0476034972677
       }
     },
