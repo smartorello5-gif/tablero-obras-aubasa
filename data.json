@@ -1,6 +1,6 @@
 {
   "modificado": "2026-12-17",
-  "actualizado": "2026-12-17T13:51:41.043534+00:00",
+  "actualizado": "2026-12-17T13:52:39.932337+00:00",
   "obras": [
     {
       "id": "9",
@@ -225,24 +225,24 @@
       "corto": "VIADUCTO / C. DESCENDENTE",
       "contratista": "FONTANA NICASTRO",
       "contrato": 6168487211.29,
-      "ejecutado": 4702084093.5199995,
-      "previsto": 3751506517.372609,
+      "ejecutado": 4774665879.5599985,
+      "previsto": 3796655944.6850595,
       "fin": "2027-02-14",
       "plazo": 0.7777777777777778,
       "toneladas_previstas": 24900.177200000002,
-      "toneladas_colocadas": 19604.670000000006,
+      "toneladas_colocadas": 19961.424000000003,
       "longitud_total_m": 7944.0,
-      "longitud_intervenida_m": 5557.401660881883,
+      "longitud_intervenida_m": 5696.052796254624,
       "plazo_contrato_dias": 270,
       "dias_corridos_consumidos": 210,
       "plazo_corte": "2026-12-17",
       "inicio": "2026-05-21",
       "fin_prevista": "2027-02-14",
       "produccion_efectiva": {
-        "toneladas": 19604.670000000006,
-        "dias": 108,
-        "corte": "2026-12-15",
-        "promedio": 181.52472222222227
+        "toneladas": 19961.424000000006,
+        "dias": 109,
+        "corte": "2026-12-16",
+        "promedio": 183.1323302752294
       }
     },
     {
