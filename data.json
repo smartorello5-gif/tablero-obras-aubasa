@@ -1,6 +1,6 @@
 {
   "modificado": "2026-12-17",
-  "actualizado": "2026-12-17T13:42:45.500916+00:00",
+  "actualizado": "2026-12-17T13:45:20.398243+00:00",
   "obras": [
     {
       "id": "9",
@@ -144,8 +144,8 @@
       "corto": "CONEXIÓN CITY BELL - RENGLÓN 2 (Centenario)",
       "contratista": "OCSA S.A.",
       "contrato": 9660000000.04,
-      "ejecutado": 6462751938.959999,
-      "previsto": 6462751938.949373,
+      "ejecutado": 6469891596.19,
+      "previsto": 6469891596.181374,
       "fin": "2027-08-13",
       "plazo": 0.5555555555555556,
       "toneladas_previstas": 3462.6971999999996,
@@ -160,7 +160,7 @@
       "produccion_efectiva": {
         "toneladas": 0,
         "dias": 0,
-        "corte": "2026-12-15",
+        "corte": "2026-12-16",
         "promedio": null
       }
     },
