@@ -1,6 +1,6 @@
 {
   "modificado": "2026-12-17",
-  "actualizado": "2026-12-17T14:34:03.395515+00:00",
+  "actualizado": "2026-12-18T00:05:37.939907+00:00",
   "obras": [
     {
       "id": "9",
@@ -50,10 +50,10 @@
       "inicio": "2025-10-15",
       "fin_prevista": "2027-03-15",
       "produccion_efectiva": {
-        "toneladas": 104135.71143999998,
+        "toneladas": 102955.47063999997,
         "dias": 183,
         "corte": "2026-12-16",
-        "promedio": 569.0476034972677
+        "promedio": 562.5982002185791
       }
     },
     {
@@ -104,10 +104,10 @@
       "inicio": "2025-12-09",
       "fin_prevista": "2027-03-03",
       "produccion_efectiva": {
-        "toneladas": 59285.40055999999,
+        "toneladas": 58486.93495999999,
         "dias": 145,
         "corte": "2026-12-16",
-        "promedio": 408.86483144827577
+        "promedio": 403.358172137931
       }
     },
     {
@@ -325,6 +325,28 @@
         "corte": "2026-12-16",
         "promedio": 259.55074
       }
+    },
+    {
+      "id": "20",
+      "nombre": "AUTOPISTA BS AS - LA PLATA",
+      "tramo": "4TO CARRIL + REP. KM 11,4 A KM 20,0 CALZ. DESCEN.",
+      "corto": "4TO CARRIL + REP. KM 11,4 A KM 20,0 CALZ. DESCEN.",
+      "contratista": "KAVOS S.A. - C&E UT",
+      "contrato": 10441803026.519997,
+      "ejecutado": 87123803.05,
+      "previsto": 10261679.5,
+      "fin": "2027-11-13",
+      "plazo": 0.09041095890410959,
+      "toneladas_previstas": 4188.1,
+      "toneladas_colocadas": 390.0,
+      "longitud_total_m": 8600.0,
+      "longitud_intervenida_m": 0.0,
+      "plazo_contrato_dias": 365,
+      "dias_corridos_consumidos": 33,
+      "plazo_corte": "2026-12-17",
+      "inicio": "2026-11-14",
+      "fin_prevista": "2027-11-13",
+      "produccion_efectiva": null
     }
   ],
   "terminadas": [
@@ -458,50 +480,6 @@
         "dias": 107,
         "corte": "2025-12-30",
         "promedio": 223.80448971962616
-      }
-    },
-    {
-      "id": "7",
-      "nombre": "RUTA PROVINCIAL N°63",
-      "tramo": "DOLORES - CROTTO  /  C. ASCENDENTE",
-      "contratista": "MARCALBA",
-      "fin": "2025-08-29",
-      "toneladas_previstas": 1304.77,
-      "toneladas_colocadas": 934.8,
-      "longitud_total_m": 5900.0,
-      "longitud_intervenida_m": 5900.0,
-      "plazo_contrato_dias": 150,
-      "dias_corridos_consumidos": 150,
-      "plazo_corte": "2026-12-17",
-      "inicio": "2025-04-01",
-      "fin_prevista": "2025-08-29",
-      "produccion_efectiva": {
-        "toneladas": 8726.064,
-        "dias": 35,
-        "corte": "2026-12-17",
-        "promedio": 249.3161142857143
-      }
-    },
-    {
-      "id": "8",
-      "nombre": "RUTA PROVINCIAL N°63",
-      "tramo": "CROTTO - DOLORES  /  C. DESCENDENTE ",
-      "contratista": "MARCALBA",
-      "fin": "2025-09-30",
-      "toneladas_previstas": 2346.42,
-      "toneladas_colocadas": 2924.9300000000003,
-      "longitud_total_m": 11300.0,
-      "longitud_intervenida_m": 11300.0,
-      "plazo_contrato_dias": 138,
-      "dias_corridos_consumidos": 581,
-      "plazo_corte": "2026-12-17",
-      "inicio": "2025-05-15",
-      "fin_prevista": "2025-09-30",
-      "produccion_efectiva": {
-        "toneladas": 12315.104000000001,
-        "dias": 42,
-        "corte": "2026-12-17",
-        "promedio": 293.21676190476194
       }
     }
   ]
