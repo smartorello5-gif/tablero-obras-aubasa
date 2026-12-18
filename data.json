@@ -1,6 +1,6 @@
 {
   "modificado": "2026-12-18",
-  "actualizado": "2026-12-18T14:40:47.345314+00:00",
+  "actualizado": "2026-12-18T14:45:48.352928+00:00",
   "obras": [
     {
       "id": "9",
@@ -226,7 +226,7 @@
       "contratista": "FONTANA NICASTRO",
       "contrato": 6168487211.29,
       "ejecutado": 4802236602.799999,
-      "previsto": 3796655944.6850595,
+      "previsto": 3841805371.99751,
       "fin": "2027-02-14",
       "plazo": 0.7814814814814814,
       "toneladas_previstas": 24900.177200000002,
@@ -241,7 +241,7 @@
       "produccion_efectiva": {
         "toneladas": 20102.388000000006,
         "dias": 109,
-        "corte": "2026-12-16",
+        "corte": "2026-12-17",
         "promedio": 184.42557798165143
       }
     },
