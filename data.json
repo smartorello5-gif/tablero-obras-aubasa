@@ -1,6 +1,6 @@
 {
   "modificado": "2026-12-18",
-  "actualizado": "2026-12-18T14:32:46.091959+00:00",
+  "actualizado": "2026-12-18T14:36:47.760237+00:00",
   "obras": [
     {
       "id": "9",
@@ -171,8 +171,8 @@
       "corto": "KM 340 (CNEL. VIDAL) A KM 273 (MAIPÚ) ETAPA 2",
       "contratista": "FONTANA-LUCIANO UT",
       "contrato": 19060774212.149998,
-      "ejecutado": 9889999907.110003,
-      "previsto": 10183124938.598743,
+      "ejecutado": 9997108167.110003,
+      "previsto": 10235220477.712711,
       "fin": "2027-07-31",
       "plazo": 0.49777777777777776,
       "toneladas_previstas": 97182.03160000002,
@@ -187,7 +187,7 @@
       "produccion_efectiva": {
         "toneladas": 52805.08416,
         "dias": 115,
-        "corte": "2026-12-16",
+        "corte": "2026-12-17",
         "promedio": 459.1746448695652
       }
     },
