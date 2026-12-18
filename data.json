@@ -1,6 +1,6 @@
 {
   "modificado": "2026-12-18",
-  "actualizado": "2026-12-18T15:22:46.468521+00:00",
+  "actualizado": "2026-12-18T15:24:45.482783+00:00",
   "obras": [
     {
       "id": "9",
@@ -306,8 +306,8 @@
       "corto": "DISTRIBUIDOR DIAGONAL 74",
       "contratista": "PELQUE",
       "contrato": 3324952614.45,
-      "ejecutado": 2028911384.49,
-      "previsto": 1981524976.3459992,
+      "ejecutado": 2029628101.99,
+      "previsto": 1982241693.8459992,
       "fin": "2027-02-01",
       "plazo": 0.7444444444444445,
       "toneladas_previstas": 17112.8528,
@@ -322,7 +322,7 @@
       "produccion_efectiva": {
         "toneladas": 5191.0148,
         "dias": 20,
-        "corte": "2026-12-16",
+        "corte": "2026-12-17",
         "promedio": 259.55074
       }
     },
