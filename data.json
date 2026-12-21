@@ -1,6 +1,6 @@
 {
   "modificado": "2026-12-21",
-  "actualizado": "2026-12-21T18:02:47.011872+00:00",
+  "actualizado": "2026-12-21T18:05:45.081005+00:00",
   "obras": [
     {
       "id": "9",
@@ -322,7 +322,7 @@
       "produccion_efectiva": {
         "toneladas": 5191.0148,
         "dias": 20,
-        "corte": "2026-12-19",
+        "corte": "2026-12-20",
         "promedio": 259.55074
       }
     },
