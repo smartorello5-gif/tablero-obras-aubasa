@@ -1,6 +1,6 @@
 {
   "modificado": "2026-12-21",
-  "actualizado": "2026-12-21T17:59:49.120084+00:00",
+  "actualizado": "2026-12-21T18:01:45.376908+00:00",
   "obras": [
     {
       "id": "9",
@@ -268,7 +268,7 @@
       "produccion_efectiva": {
         "toneladas": 41764.0908,
         "dias": 98,
-        "corte": "2026-12-19",
+        "corte": "2026-12-20",
         "promedio": 426.1641918367347
       }
     },
@@ -280,7 +280,7 @@
       "contratista": "POSE",
       "contrato": 10895985337.449999,
       "ejecutado": 8873305569.55,
-      "previsto": 4499834141.677857,
+      "previsto": 4647670613.264488,
       "fin": "2027-05-06",
       "plazo": 0.5848484848484848,
       "toneladas_previstas": 53320.78199999999,
@@ -295,7 +295,7 @@
       "produccion_efectiva": {
         "toneladas": 47195.057199999996,
         "dias": 90,
-        "corte": "2026-12-17",
+        "corte": "2026-12-20",
         "promedio": 524.3895244444444
       }
     },
