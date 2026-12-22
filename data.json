@@ -1,6 +1,6 @@
 {
   "modificado": "2026-12-22",
-  "actualizado": "2026-12-22T15:13:42.995690+00:00",
+  "actualizado": "2026-12-22T15:17:43.086627+00:00",
   "obras": [
     {
       "id": "9",
@@ -172,7 +172,7 @@
       "contratista": "FONTANA-LUCIANO UT",
       "contrato": 19060774212.149998,
       "ejecutado": 10024456227.110003,
-      "previsto": 10391507095.054615,
+      "previsto": 10443602634.168583,
       "fin": "2027-07-31",
       "plazo": 0.5066666666666667,
       "toneladas_previstas": 97182.03160000002,
@@ -187,7 +187,7 @@
       "produccion_efectiva": {
         "toneladas": 52805.08416,
         "dias": 115,
-        "corte": "2026-12-20",
+        "corte": "2026-12-21",
         "promedio": 459.1746448695652
       }
     },
