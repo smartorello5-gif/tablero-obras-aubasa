@@ -1,6 +1,6 @@
 {
   "modificado": "2026-12-22",
-  "actualizado": "2026-12-22T15:22:43.235278+00:00",
+  "actualizado": "2026-12-22T15:24:43.429489+00:00",
   "obras": [
     {
       "id": "9",
@@ -144,8 +144,8 @@
       "corto": "CONEXIÓN CITY BELL - RENGLÓN 2 (Centenario)",
       "contratista": "OCSA S.A.",
       "contrato": 9660000000.04,
-      "ejecutado": 6661070288.719998,
-      "previsto": 6661070288.709639,
+      "ejecutado": 6727623966.149998,
+      "previsto": 6727623966.128727,
       "fin": "2027-08-13",
       "plazo": 0.5648148148148148,
       "toneladas_previstas": 3462.6971999999996,
@@ -160,7 +160,7 @@
       "produccion_efectiva": {
         "toneladas": 0,
         "dias": 0,
-        "corte": "2026-12-20",
+        "corte": "2026-12-21",
         "promedio": null
       }
     },
@@ -306,8 +306,8 @@
       "corto": "DISTRIBUIDOR DIAGONAL 74",
       "contratista": "PELQUE",
       "contrato": 3324952614.45,
-      "ejecutado": 2058419999.06,
-      "previsto": 2011033590.908399,
+      "ejecutado": 2076533769.2,
+      "previsto": 2024478863.593199,
       "fin": "2027-02-01",
       "plazo": 0.7666666666666667,
       "toneladas_previstas": 17112.8528,
@@ -322,7 +322,7 @@
       "produccion_efectiva": {
         "toneladas": 5191.0148,
         "dias": 20,
-        "corte": "2026-12-20",
+        "corte": "2026-12-22",
         "promedio": 259.55074
       }
     },
