@@ -1,6 +1,6 @@
 {
   "modificado": "2026-12-22",
-  "actualizado": "2026-12-22T15:17:43.086627+00:00",
+  "actualizado": "2026-12-22T15:18:44.458875+00:00",
   "obras": [
     {
       "id": "9",
@@ -199,7 +199,7 @@
       "contratista": "VIAL AGRO",
       "contrato": 24032992675.16,
       "ejecutado": 14000773723.040003,
-      "previsto": 14470040392.78454,
+      "previsto": 14533814275.177767,
       "fin": "2027-09-13",
       "plazo": 0.5074074074074074,
       "toneladas_previstas": 124714.5524,
@@ -214,7 +214,7 @@
       "produccion_efectiva": {
         "toneladas": 75865.01035515426,
         "dias": 140,
-        "corte": "2026-12-20",
+        "corte": "2026-12-21",
         "promedio": 541.8929311082447
       }
     },
