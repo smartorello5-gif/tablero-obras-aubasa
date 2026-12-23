@@ -1,6 +1,6 @@
 {
   "modificado": "2026-12-23",
-  "actualizado": "2026-12-23T14:25:44.357795+00:00",
+  "actualizado": "2026-12-23T14:29:43.953292+00:00",
   "obras": [
     {
       "id": "9",
@@ -253,7 +253,7 @@
       "contratista": "MARCALBA",
       "contrato": 11981882529.25,
       "ejecutado": 8821219576.58,
-      "previsto": 6401992187.082619,
+      "previsto": 6432529789.135274,
       "fin": "2027-06-06",
       "plazo": 0.5388888888888889,
       "toneladas_previstas": 43366.584,
@@ -268,7 +268,7 @@
       "produccion_efectiva": {
         "toneladas": 41764.0908,
         "dias": 98,
-        "corte": "2026-12-21",
+        "corte": "2027-02-15",
         "promedio": 426.1641918367347
       }
     },
