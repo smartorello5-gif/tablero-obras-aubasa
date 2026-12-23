@@ -1,6 +1,6 @@
 {
   "modificado": "2026-12-23",
-  "actualizado": "2026-12-23T13:01:23.410015+00:00",
+  "actualizado": "2026-12-23T13:04:01.915061+00:00",
   "obras": [
     {
       "id": "9",
@@ -37,7 +37,7 @@
       "contratista": "POSE-COARCO UT",
       "contrato": 18864639802.9,
       "ejecutado": 18402318870.219994,
-      "previsto": 18509739181.82385,
+      "previsto": 18549172584.162186,
       "fin": "2027-03-15",
       "plazo": 0.839458413926499,
       "toneladas_previstas": 104346.45799999998,
@@ -52,7 +52,7 @@
       "produccion_efectiva": {
         "toneladas": 102955.47063999997,
         "dias": 183,
-        "corte": "2026-12-21",
+        "corte": "2027-02-15",
         "promedio": 562.5982002185791
       }
     },
