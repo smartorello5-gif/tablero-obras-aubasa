@@ -1,6 +1,6 @@
 {
   "modificado": "2026-12-28",
-  "actualizado": "2026-12-28T13:55:52.085015+00:00",
+  "actualizado": "2026-12-28T14:02:04.998678+00:00",
   "obras": [
     {
       "id": "9",
@@ -118,7 +118,7 @@
       "contratista": "CPC S.A.",
       "contrato": 15867544909.520004,
       "ejecutado": 6703827004.69,
-      "previsto": 7489131347.406719,
+      "previsto": 7710264826.013682,
       "fin": "2027-08-13",
       "plazo": 0.575925925925926,
       "toneladas_previstas": 10324.0608,
@@ -133,7 +133,7 @@
       "produccion_efectiva": {
         "toneladas": 0,
         "dias": 0,
-        "corte": "2026-12-23",
+        "corte": "2026-12-27",
         "promedio": null
       }
     },
