@@ -1,6 +1,6 @@
 {
   "modificado": "2026-12-28",
-  "actualizado": "2026-12-28T19:08:48.072594+00:00",
+  "actualizado": "2026-12-28T19:28:47.472283+00:00",
   "obras": [
     {
       "id": "9",
@@ -252,8 +252,8 @@
       "corto": "KM 250 (CONESA) A KM 225 (ESQ. CROTTO)",
       "contratista": "MARCALBA",
       "contrato": 11981882529.25,
-      "ejecutado": 8821219576.58,
-      "previsto": 6432529789.135274,
+      "ejecutado": 8839381661.589998,
+      "previsto": 6585217799.39855,
       "fin": "2027-06-06",
       "plazo": 0.5527777777777778,
       "toneladas_previstas": 43366.584,
