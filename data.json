@@ -1,6 +1,6 @@
 {
   "modificado": "2026-12-29",
-  "actualizado": "2026-12-29T14:06:50.391783+00:00",
+  "actualizado": "2026-12-29T15:26:54.879059+00:00",
   "obras": [
     {
       "id": "9",
@@ -266,10 +266,10 @@
       "inicio": "2026-06-12",
       "fin_prevista": "2027-06-06",
       "produccion_efectiva": {
-        "toneladas": 41764.0908,
+        "toneladas": 41771.7258000001,
         "dias": 98,
         "corte": "2027-02-15",
-        "promedio": 426.1641918367347
+        "promedio": 426.242100000001
       }
     },
     {
