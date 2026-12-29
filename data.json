@@ -1,6 +1,6 @@
 {
   "modificado": "2026-12-29",
-  "actualizado": "2026-12-29T12:14:43.336507+00:00",
+  "actualizado": "2026-12-29T13:09:53.876031+00:00",
   "obras": [
     {
       "id": "9",
@@ -64,7 +64,7 @@
       "contratista": "KAVOS S.A. - C&E UT",
       "contrato": 8877909055.61,
       "ejecutado": 8821118114.029999,
-      "previsto": 8813566369.463282,
+      "previsto": 0.0,
       "fin": "2026-12-31",
       "plazo": 0.9928400954653938,
       "toneladas_previstas": 41927.89952,
@@ -79,7 +79,7 @@
       "produccion_efectiva": {
         "toneladas": 39339.46848,
         "dias": 125,
-        "corte": "2026-12-27",
+        "corte": "2026-12-21",
         "promedio": 314.71574784
       }
     },
